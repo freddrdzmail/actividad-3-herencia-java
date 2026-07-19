@@ -1,0 +1,33 @@
+=== SISTEMA DE GESTI?N ESCOLAR ===
+
+ID: E001
+Nombre: Luis Arzola
+Correo: luis.arzola@universidad.mx
+Tipo: Estudiante
+Carrera: Ingenier?a de Desarrollo de Software
+Semestre: 3
+Promedio: 92.5
+Estatus: Aprobado
+Luis Arzola est? estudiando y realizando actividades de Ingenier?a de Desarrollo de Software.
+----------------------------------
+ID: E002
+Nombre: Ana L?pez
+Correo: ana.lopez@universidad.mx
+Tipo: Estudiante
+Carrera: Ingenier?a de Desarrollo de Software
+Semestre: 2
+Promedio: 68.0
+Estatus: No aprobado
+Ana L?pez est? estudiando y realizando actividades de Ingenier?a de Desarrollo de Software.
+----------------------------------
+ID: P001
+Nombre: Carlos M?ndez
+Correo: carlos.mendez@universidad.mx
+Tipo: Profesor
+Especialidad: Programaci?n Orientada a Objetos
+Horas de clase: 20
+Pago semanal: $7,000.00
+Carlos M?ndez est? impartiendo una clase de Programaci?n Orientada a Objetos.
+----------------------------------
+?Luis aprob?? true
+Pago semanal del profesor: $7,000.00
