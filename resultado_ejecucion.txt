@@ -31,3 +31,7 @@ Carlos M?ndez est? impartiendo una clase de Programaci?n Orientada a Objetos.
 ----------------------------------
 ?Luis aprob?? true
 Pago semanal del profesor: $7,000.00
+==========================================
+Actualización realizada en la rama actividad-herencia.
+Fecha: 19/07/2026.
+Autor: Luis Alfredo Arzola Rodríguez.
